@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz about Luxembourg</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <form>
+        <div class="center">
+            <h1>Quiz</h1>
+        </div>
+        <div class="question">
+            <label>What is the capital of Luxembourg?</label>
+            <input type="radio" name="capital">Esch-Alzette
+            <input type="radio" name="capital" id="answerOne">Luxembourg city
+            <input type="radio" name="capital">Ettelbruck
+        </div>
+        <div class="question">
+            <label>What is this typical Luxembourgish dish called?</label>
+            <input type="radio" name="dish">Rieslingspaschtéit
+            <input type="radio" name="dish" id="answerTwo">Gromperekichelcher
+            <input type="radio" name="dish">Kniddlelen
+        </div>
+        <div class="question">
+            <label>Which of the following wine varieties are produced in Luxembourg?</label>
+            <input type="radio" name="wine" id="answerThree">Pinots (Noir, Gris, Blanc), Auxerrois, Riesling, Rivaner, Gewürztraminer and Elbling.
+            <input type="radio" name="wine">Pinots (Noir, Gris, Blanc), Auxerrois, Riesling and Cabernet Sauvignon.
+            <input type="radio" name="wine">Pinots (Noir, Gris, Blanc), Auxerrois, Riesling and Merlot.
+        </div>
+        <div class="question">
+            <label>What is Luxembourg's official language?</label>
+            <input type="radio" name="language">French,  English
+            <input type="radio" name="language">German, French
+            <input type="radio" name="language" id="answerFour">Luxembourgish, German, French
+        </div>
+        <div class="question">
+            <label>What is the Mullerthal region often called?</label>
+            <input type="radio" name="Mullerthal" id="answerFive">Luxembourg’s little Switzerland
+            <input type="radio" name="Mullerthal">Luxembourg’s little Venice
+            <input type="radio" name="Mullerthal">Luxembourg’s little Europe
+        </div>
+
+        <button type="submit" class="btn">Send the answers</button>
+        <p id="points"></p>
+    </form>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/TextPlugin.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
